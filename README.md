@@ -1,6 +1,6 @@
 # scala-compressor
 
-[![CI](https://github.com/neubauerlukas207-cell/scala-compressor/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/scala-compressor/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/scala-compressor/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/scala-compressor/actions/workflows/ci.yml)
 
 Bezztrátový kompresor ve Scale 3 napsaný od nuly: **LZ77 s hash řetězci** najde opakování, **kanonické Huffmanovo kódování** zkrátí časté symboly a vše se ukládá do vlastního formátu `.scmp` s hlavičkou a **CRC32** pro každý blok. Data se zpracovávají **po blocích**, takže paměť nezávisí na velikosti souboru.
 
